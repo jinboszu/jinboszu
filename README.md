@@ -23,7 +23,7 @@ My name is **Bo Jin**.
 
 I received the **B.Eng. degree** in **Computer Science and Technology** from **Zhejiang University of Technology** in 2010, and the **Ph.D. degree** in **Management Sciences** from **City University of Hong Kong** in 2015.
 
-I am currently an **Associate Professor** at the **College of Management, Shenzhen University, Shenzhen, China**.
+I am currently an **Associate Professor** at the **Business School, Shenzhen University, Shenzhen, China**.
 
 My research interests include **mathematical programming** and **optimization algorithms**, with applications in **production**, **manufacturing**, **transportation**, and **logistics**.
 
